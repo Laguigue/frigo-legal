@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité · Frigo</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Frigo</a>
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Dernière mise à jour : 2 décembre 2026</p>
+
+  <p>Frigo est une application qui aide un foyer à suivre ce qu'il y a dans son frigo, son
+    congélateur et son placard, à la voix, et à cuisiner ce qui va périmer. Cette page dit
+    quelles données Frigo traite, pourquoi, où elles vont et combien de temps elles sont gardées.</p>
+
+  <h2>Qui est responsable</h2>
+  <p>Frigo est édité par Guillaume Darricau, développeur indépendant, en France, responsable du
+    traitement de tes données. Pour toute question ou demande :
+    <a href="mailto:g.darricau@hotmail.com?subject=Frigo%20-%20donn%C3%A9es%20personnelles">g.darricau@hotmail.com</a>.</p>
+
+  <h2>Ce que Frigo ne fait pas</h2>
+  <ul>
+    <li>Pas de publicité, pas de revente de données, pas de pistage entre applications ou sites.</li>
+    <li>Pas d'outil de mesure d'audience.</li>
+    <li>Le son de ta voix ne quitte jamais ton téléphone : il est transformé en texte sur
+      l'appareil.</li>
+  </ul>
+
+  <h2>Les données traitées</h2>
+
+  <h3>Ton compte</h3>
+  <p>Quand tu te connectes avec Apple ou Google : un identifiant, ton adresse e-mail (ou
+    l'adresse relais d'Apple si tu masques la tienne) et le prénom que te donne ton fournisseur
+    de connexion ou que tu saisis. Les autres membres de ton foyer voient ce prénom.</p>
+
+  <h3>Ton foyer</h3>
+  <ul>
+    <li>Les produits que tu ranges : nom, quantité, emplacement, dates (achat, ouverture,
+      péremption), qui les a ajoutés, et leurs entrées et sorties.</li>
+    <li>Les membres du foyer et les invitations (un code valable 48 heures).</li>
+    <li>Les recettes proposées, importées, mises en favori ou cuisinées.</li>
+    <li>Tes préférences de notification et le jeton qui permet d'envoyer des notifications à ton
+      téléphone.</li>
+    <li>L'état de l'abonnement du foyer et ce qu'il a dépensé en IA ce mois-ci.</li>
+  </ul>
+
+  <h3>Ce que tu envoies à l'IA</h3>
+  <ul>
+    <li><strong>La dictée</strong> : le texte de ce que tu dis, transcrit sur ton téléphone,
+      avec la liste des produits de ton foyer, pour comprendre ce que tu as acheté, mangé ou
+      déplacé. Ce texte n'est pas conservé par Frigo : seuls les produits que tu valides
+      sont enregistrés.</li>
+    <li><strong>Le ticket de caisse</strong> : le texte lu sur ton téléphone ; la photo du ticket
+      uniquement si tu demandes « Relire avec la photo ». Ni le texte ni la photo ne sont
+      conservés : ils sont oubliés après la lecture, et effacés de ton téléphone quand tu fermes
+      le scan.</li>
+    <li><strong>Une recette importée</strong> : les photos ou le PDF que tu choisis. Si tu
+      enregistres la recette, ces photos ou ce PDF sont gardés avec elle, visibles par ton seul
+      foyer.</li>
+    <li><strong>Les idées de recettes</strong> : les produits de ton foyer et ses goûts (recettes
+      favorites, recettes cuisinées récemment), sans ton nom ni ton e-mail.</li>
+  </ul>
+
+  <h3>Les photos</h3>
+  <ul>
+    <li>Les photos des plats que Frigo fait générer par l'IA ne montrent qu'un plat : elles sont
+      partagées entre tous les foyers qui ont la même recette.</li>
+    <li>La photo d'un plat que tu prends pour une recette importée reste privée, visible par ton
+      seul foyer.</li>
+  </ul>
+
+  <h3>L'abonnement</h3>
+  <p>Le paiement se fait par l'App Store ou Google Play : Frigo ne voit jamais tes moyens de
+    paiement. RevenueCat reçoit ton identifiant Frigo et l'historique de tes achats, pour
+    savoir si ton foyer est premium.</p>
+
+  <h2>Pourquoi, et sur quelle base</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Usage</th><th>Base légale</th></tr>
+    <tr><td>Faire marcher Frigo : compte, foyer partagé, inventaire, dictée, scan, recettes</td>
+      <td>L'exécution du service que tu demandes (contrat)</td></tr>
+    <tr><td>Le résumé quotidien de ce qui va périmer</td>
+      <td>Ton consentement, donné à ton téléphone et retirable à tout moment dans Réglages</td></tr>
+    <tr><td>L'abonnement et le plafond de dépense en IA</td>
+      <td>L'exécution du contrat</td></tr>
+    <tr><td>La sécurité : limiter les abus, garder une trace des changements du stock</td>
+      <td>L'intérêt légitime à protéger le service et ses foyers</td></tr>
+  </table>
+  </div>
+
+  <h2>Les sous-traitants</h2>
+  <p>Frigo s'appuie sur ces prestataires, qui ne traitent tes données que pour lui :</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Prestataire</th><th>Rôle</th><th>Lieu</th></tr>
+    <tr><td>Supabase</td><td>Base de données, connexion, stockage des photos</td><td>Union européenne (Paris)</td></tr>
+    <tr><td>Railway</td><td>Hébergement du serveur de Frigo</td><td>Union européenne (Pays-Bas)</td></tr>
+    <tr><td>Google (Gemini)</td><td>IA : dictée, ticket, lecture et suggestion de recettes, photos de plats</td><td>Peut traiter hors de l'Union européenne, notamment aux États-Unis</td></tr>
+    <tr><td>RevenueCat</td><td>Suivi des abonnements</td><td>États-Unis</td></tr>
+    <tr><td>Expo (650 Industries)</td><td>Envoi des notifications</td><td>États-Unis</td></tr>
+    <tr><td>Apple, Google</td><td>Connexion, paiement, distribution de l'app</td><td>Selon leurs propres politiques</td></tr>
+  </table>
+  </div>
+  <p>Google n'utilise pas ce que Frigo envoie à Gemini pour entraîner ses modèles ; il peut le
+    garder une durée limitée pour détecter les abus. Les transferts hors de l'Union européenne
+    sont encadrés par le cadre de protection des données UE–États-Unis ou par les clauses
+    contractuelles types de la Commission européenne.</p>
+
+  <h2>Combien de temps</h2>
+  <ul>
+    <li>Tant que ton compte existe, tes données et celles de ton foyer sont gardées.</li>
+    <li>Quand tu supprimes ton compte (Réglages › Supprimer mon compte), ton compte de
+      connexion, ton prénom, tes jetons de notification et ton historique d'achats chez
+      RevenueCat sont effacés. Ce que tu as mis dans le foyer y reste pour les autres membres,
+      sans ton nom.</li>
+    <li>Un foyer dont le dernier membre part est supprimé, puis effacé définitivement 30 jours
+      plus tard, avec ses photos.</li>
+    <li>Ton téléphone garde une copie de ce que tu as consulté pendant une semaine au plus, pour
+      marcher hors ligne. Elle est effacée quand tu te déconnectes.</li>
+  </ul>
+
+  <h2>Tes droits</h2>
+  <p>Tu peux accéder à tes données, les corriger, les effacer, en recevoir une copie dans un
+    format lisible, t'opposer à un traitement ou en demander la limitation. La suppression du
+    compte se fait directement dans l'app. Pour le reste, écris à
+    <a href="mailto:g.darricau@hotmail.com?subject=Frigo%20-%20mes%20donn%C3%A9es">g.darricau@hotmail.com</a> :
+    je réponds sous un mois.</p>
+  <p>Si tu penses que tes droits ne sont pas respectés, tu peux saisir la CNIL
+    (<a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>).</p>
+
+  <h2>Les enfants</h2>
+  <p>Frigo s'adresse aux personnes de 15 ans et plus.</p>
+
+  <h2>Les changements</h2>
+  <p>Quand cette politique change (par exemple pour un nouveau prestataire d'IA), elle est mise
+    à jour sur cette page et la date en haut change.</p>
+</main>
+</body>
+</html>
